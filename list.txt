@@ -1,2 +1,0 @@
-name   lastname   state
-xhanti daka here

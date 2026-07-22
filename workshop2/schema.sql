@@ -14,13 +14,13 @@ DROP TABLE IF EXISTS students;
 -- NOT NULL = every row MUST have this value
 CREATE TABLE students (
     student_id INTEGER PRIMARY KEY,
-    name TEXT NOT NULL,
+    student_name TEXT NOT NULL,
     email TEXT NOT NULL,
     grade INTEGER NOT NULL
 );
 
 -- Insert sample data (5 students)
-INSERT INTO students (student_id, name, email, grade) VALUES
+INSERT INTO students (student_id, student_name, email, grade) VALUES
 (1, 'Xhanti', 'xhmohcpt025@student.wethinkcode.co.za', 95),
 (2, 'Yamkela', 'yamkela@student.wethinkcode.co.za', 88),
 (3, 'Sipho', 'sipho@student.wethinkcode.co.za', 78),
